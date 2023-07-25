@@ -1,0 +1,6 @@
+![image](https://github.com/benklee127/AirBnb/assets/6230804/1f1b8e0d-974b-421d-b991-1d24378eb256)
+![image](https://github.com/benklee127/AirBnb/assets/6230804/77b309a3-6a62-4a17-9cc1-5c10b44f668d)
+![image](https://github.com/benklee127/AirBnb/assets/6230804/8402709f-dbfe-4ac6-a114-3e30c8338788)
+![image](https://github.com/benklee127/AirBnb/assets/6230804/fa565961-a5ef-48f4-9389-721cf0e039e0)
+![image](https://github.com/benklee127/AirBnb/assets/6230804/352348cf-752e-4c53-b5f2-7fbbcd7c46d9)
+![image](https://github.com/benklee127/AirBnb/assets/6230804/b35e049f-e8d6-4979-b36d-ea89cbe29e25)
